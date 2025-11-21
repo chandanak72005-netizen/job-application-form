@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1><span class="material-icons">work</span> Job Application Form</h1>
+  <p>Please complete the form below to apply for a position</p>
+</header>
+
+<div class="container">
+
+  <!-- UPDATED: Removed PHP action -->
+  <form id="jobForm" action="thankyou.html" method="GET">
+
+    <!-- PERSONAL INFO -->
+    <h2 class="section-title"><span class="material-icons">person</span> Personal Information</h2>
+
+    <div class="row">
+      <div class="col">
+        <label>First Name</label>
+        <input type="text" name="first_name" required>
+      </div>
+      <div class="col">
+        <label>Middle Name</label>
+        <input type="text" name="middle_name">
+      </div>
+      <div class="col">
+        <label>Last Name</label>
+        <input type="text" name="last_name" required>
+      </div>
+    </div>
+
+    <label>Gender</label>
+    <div class="radio-group">
+      <label><input type="radio" name="gender" value="Male" required> Male</label>
+      <label><input type="radio" name="gender" value="Female" required> Female</label>
+      <label><input type="radio" name="gender" value="Other" required> Other</label>
+    </div>
+
+    <label>Street Address</label>
+    <input type="text" name="street">
+
+    <div class="row">
+      <div class="col">
+        <label>City</label>
+        <input type="text" name="city">
+      </div>
+      <div class="col">
+        <label>State / Province</label>
+        <input type="text" name="state">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <label>Postal / Zip Code</label>
+        <input type="text" name="zip">
+      </div>
+      <div class="col">
+        <label>Country</label>
+        <input type="text" name="country">
+      </div>
+    </div>
+
+    <label>Email Address</label>
+    <input type="email" name="email" required>
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" placeholder="10 digits" required>
+
+
+    <!-- JOB DETAILS -->
+    <h2 class="section-title"><span class="material-icons">apartment</span> Job Details</h2>
+
+    <label>Position Applied For</label>
+    <input type="text" name="position" required>
+
+    <label>Years of Experience</label>
+    <select name="experience">
+      <option>Fresher</option>
+      <option>1-2 Years</option>
+      <option>3-5 Years</option>
+      <option>5+ Years</option>
+    </select>
+
+    <label>Skills</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="skills[]" value="Java"> Java</label>
+      <label><input type="checkbox" name="skills[]" value="Python"> Python</label>
+      <label><input type="checkbox" name="skills[]" value="HTML/CSS"> HTML/CSS</label>
+      <label><input type="checkbox" name="skills[]" value="JavaScript"> JavaScript</label>
+      <label><input type="checkbox" name="skills[]" value="SQL"> SQL</label>
+    </div>
+
+    <label>Available Start Date</label>
+    <input type="date" name="start_date">
+
+    <label>Preferred Interview Date</label>
+    <input type="date" name="interview_date">
+
+    <label>Current Employment Status</label>
+    <select name="employment_status">
+      <option>Employed</option>
+      <option>Unemployed</option>
+      <option>Self-employed</option>
+      <option>Student</option>
+    </select>
+
+    <label>Job Type</label>
+    <select name="job_type">
+      <option>Full-time</option>
+      <option>Part-time</option>
+      <option>Internship</option>
+      <option>Contract</option>
+    </select>
+
+    <label>Willing to Relocate?</label>
+    <div class="radio-group">
+      <label><input type="radio" name="relocate" value="Yes" required> Yes</label>
+      <label><input type="radio" name="relocate" value="No" required> No</label>
+    </div>
+
+    <label>Expected Salary</label>
+    <input type="text" name="salary">
+
+
+    <!-- COVER LETTER -->
+    <h2 class="section-title"><span class="material-icons">description</span> Cover Letter</h2>
+    <textarea name="cover_letter" rows="5" placeholder="Write a short cover letter..."></textarea>
+
+
+    <!-- DOCUMENTS (upload removed since no backend) -->
+    <h2 class="section-title"><span class="material-icons">upload_file</span> Documents</h2>
+
+    <label>Upload Resume (Feature removed without backend)</label>
+    <input type="file" disabled placeholder="Not available without server">
+
+    <label>Upload Other Documents (Optional)</label>
+    <input type="file" disabled placeholder="Not available without server">
+
+
+    <!-- REFERENCES -->
+    <h2 class="section-title"><span class="material-icons">contacts</span> References</h2>
+
+    <label>Reference Full Name</label>
+    <input type="text" name="ref_name">
+
+    <label>Reference Email</label>
+    <input type="email" name="ref_email">
+
+
+    <!-- SUBMIT BUTTON -->
+    <button type="submit" id="submitBtn">
+      <span class="material-icons">send</span> Submit Application
+    </button>
+
+  </form>
+</div>
+
+<script>
+  $("#submitBtn").click(function(){
+    alert("Your application has been submitted!");
+  });
+</script>
+
+</body>
+</html>
